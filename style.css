@@ -14,7 +14,7 @@
 .first header{
     padding-top: 15px;
     display: flex;
-    gap: 230px;
+    gap: 10%;
     align-items: center;
     position: sticky;
     top: 0;
@@ -28,7 +28,7 @@
 }
 .first header nav ul{
     display: flex;
-    gap:100px ;
+    gap:100px;
     color: #ffffff;
     cursor: pointer;
 }
@@ -186,7 +186,7 @@
 }
 .fifth .content{
     display: flex;
-    gap: 25px;
+    gap: 1.9%;
     align-items: center;
     justify-content: center;
 }
@@ -517,13 +517,13 @@ margin-top: 30px;
 }
 .seventh .right img:nth-child(2){
     margin-bottom: -3px;
-    margin-left: 63px;
+    margin-left: 8.5%;
     position: relative;
     z-index: 1;
 }
 .seventh .right img:nth-child(1){
     margin-bottom: -500px;
-    margin-left: 200px;
+    margin-left: 30%;
     position: relative;
     z-index: 2;
 }
@@ -543,7 +543,7 @@ margin-top: 30px;
     margin-top: 24px;
 }
 .blast2{
-    margin-left: 1079px;
+    margin-left: 70.5%;
 }
 .ninth{
     border: 1px solid #f9c06a;
@@ -643,7 +643,7 @@ margin-top: 30px;
 .cup{
     display: flex;
     justify-content: center;
-    gap: 938px;
+    gap: 60%;
     margin-top: -250px;
 }
 footer{
